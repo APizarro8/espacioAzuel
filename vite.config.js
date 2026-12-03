@@ -1,8 +1,13 @@
-export default {
+
+import { defineConfig } from 'vite'
+
+export default defineConfig({
   base: '/espacioAzuel/',
-   plugins: [vue()],
+
   build: {
-    sourcemap: true // False para ofuscar el código
+    outDir: 'dist',
+    emptyOutDir: true,
+    sourcemap: true
   }
-};
+})
 
