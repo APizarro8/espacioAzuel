@@ -1,5 +1,5 @@
 export default {
-  base: '/espacio_azuel/',
+  base: '/espacioAzuel/',
    plugins: [vue()],
   build: {
     sourcemap: true // False para ofuscar el código
