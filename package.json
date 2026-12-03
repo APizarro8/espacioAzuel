@@ -1,0 +1,23 @@
+{
+  "name": "espacioazuel",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "ol": "^10.11.0",
+    "proj4": "^2.22.0",
+    "pubsub-js": "^1.9.5"
+  },
+  "devDependencies": {
+    "sass-embedded": "^1.105.1",
+    "vite": "^8.3.4"
+  }
+}
